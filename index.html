@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Omaportfolio — TristanPbty</title>
+  <meta name="description" content="Portfolio de TristanPbty — projets web, Minecraft, Discord. Style Omarchy.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .hero-name{font-size:clamp(34px,6vw,72px);line-height:1.0;color:var(--fg-bright);margin:8px 0 10px;letter-spacing:-0.02em}
+    .hero-name .accent{color:var(--accent)}
+    .lead{color:var(--fg);line-height:1.8;max-width:70ch;margin-top:10px}
+    .section{margin-top:28px}
+    .section-title{font-family:var(--mono);font-size:12px;color:var(--fg-dark);margin-bottom:14px;letter-spacing:0.08em;text-transform:uppercase}
+    .chips{display:flex;flex-wrap:wrap;gap:10px}
+    .chip{padding:8px 12px;border:1px solid var(--border);background:rgba(36,40,59,0.35);font-family:var(--mono);font-size:12px;color:var(--fg-light)}
+    .projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .project{display:block;padding:18px;border:1px solid var(--border);background:rgba(36,40,59,0.28);text-decoration:none;color:inherit;transition:background var(--transition),border-color var(--transition),transform var(--transition)}
+    .project:hover{border-color:var(--accent);background:rgba(36,40,59,0.6);transform:translateY(-1px)}
+    .project-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;margin-bottom:8px}
+    .project h3{color:var(--fg-bright);font-size:16px}
+    .project p{color:var(--fg);font-size:13px;line-height:1.7}
+    .project-tag{font-family:var(--mono);font-size:10px;color:var(--accent);border:1px solid rgba(122,162,247,0.35);padding:4px 7px;white-space:nowrap}
+    .contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .contact-card{display:flex;gap:14px;align-items:center;padding:16px;border:1px solid var(--border);background:rgba(36,40,59,0.28);text-decoration:none;color:inherit}
+    .contact-card:hover{border-color:var(--accent)}
+    .contact-k{font-family:var(--mono);font-size:11px;color:var(--fg-dark)}
+    .contact-v{color:var(--fg-bright);font-size:14px;margin-top:3px;word-break:break-word}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}
+    .mini-kv{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid rgba(65,72,104,0.4);font-size:13px}
+    .mini-kv:last-child{border-bottom:none;padding-bottom:0}
+    .mini-kv .k{font-family:var(--mono);color:var(--fg-dark);font-size:12px}
+    .mini-kv .v{color:var(--fg-light);text-align:right}
+    @media (max-width:900px){.projects,.contact-grid,.about-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="wallpaper" aria-hidden="true"><img src="assets/bg.webp" alt="" class="wallpaper-img"><div class="wallpaper-overlay"></div></div>
+  <header class="topbar">
+    <div class="topbar-left"><img src="assets/omarchy.png" alt="Omarchy" class="logo-mark"><span class="site-name">omaportfolio</span></div>
+    <nav class="page-manager" aria-label="Pages">
+      <button class="ws active" data-page="home" data-index="1">1</button>
+      <button class="ws" data-page="desktop" data-index="2">2</button>
+    </nav>
+    <div class="topbar-right"><div class="theme-picker"><label class="theme-picker-label" for="theme-select" data-i18n="theme.label">thème</label><select id="theme-select" class="theme-select"><option value="tokyo-night">tokyo night</option></select></div></div>
+  </header>
+  <main class="desktop">
+    <section class="window" id="window">
+      <div class="window-bar"><div class="window-bar-left"><span class="window-dot"></span><span class="window-title"><span id="window-title-text">portfolio</span></span></div><div class="window-bar-right"><span class="window-meta" id="window-meta">1 / 2</span></div></div>
+      <div class="window-body"><article class="page active" id="page-home"><div class="link-page">
+
+        <p class="clock-label" data-i18n="hero.kicker">portfolio / dev</p>
+        <h1 class="hero-name">Tristan<span class="accent">Pbty</span>.</h1>
+        <p class="lead" data-i18n="hero.lead">Étudiant en France, j’aime coder et créer des projets web, Minecraft et Discord. Je touche un peu à tout et j’apprends en construisant.</p>
+        <div class="btn-row" style="margin-top:18px">
+          <a class="btn-primary" href="https://github.com/TristanPbty" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn-secondary" href="https://sites.arthurp.fr" target="_blank" rel="noopener" data-i18n="btn.sites">Mes sites ↗</a>
+        </div>
+
+        <div class="section about-grid">
+          <div class="panel">
+            <div class="panel-title" data-i18n="about.title">À propos</div>
+            <p style="color:var(--fg);line-height:1.85" data-i18n="about.text">Je suis TristanPbty, un étudiant basé en France. J’aime développer des petits projets utiles ou fun : des outils web, des trucs autour de Minecraft, et des projets Discord. Mon objectif : apprendre, expérimenter, et publier.</p>
+          </div>
+          <div class="panel">
+            <div class="panel-title" data-i18n="info.title">Infos</div>
+            <div class="mini-kv"><span class="k" data-i18n="info.role.k">Rôle</span><span class="v" data-i18n="info.role.v">Étudiant / dev</span></div>
+            <div class="mini-kv"><span class="k" data-i18n="info.loc.k">Localisation</span><span class="v">France</span></div>
+            <div class="mini-kv"><span class="k" data-i18n="info.interests.k">Intérêts</span><span class="v">Minecraft, Discord, web</span></div>
+            <div class="mini-kv"><span class="k" data-i18n="info.style.k">Style</span><span class="v">Omarchy / Tokyo Night</span></div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title" data-i18n="skills.title">Compétences</div>
+          <div class="chips">
+            <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Python</span><span class="chip">Linux</span><span class="chip">Git / GitHub</span><span class="chip">Discord bots</span><span class="chip">Minecraft</span><span class="chip" data-i18n="skills.more">Un peu de tout</span>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title" data-i18n="projects.title">Projets</div>
+          <div class="projects">
+            <a class="project" href="https://sites.arthurp.fr/omamc/" target="_blank" rel="noopener">
+              <div class="project-top"><h3>Omamc</h3><span class="project-tag">Web / Minecraft</span></div>
+              <p data-i18n="p.omamc">Boîte à outils Minecraft (coords, color codes, skins, etc.) en style Omarchy.</p>
+            </a>
+            <a class="project" href="https://sites.arthurp.fr/omaclock/" target="_blank" rel="noopener">
+              <div class="project-top"><h3>Omaclock</h3><span class="project-tag">Web tool</span></div>
+              <p data-i18n="p.omaclock">Horloge / chrono / minuteur dans un style Omarchy.</p>
+            </a>
+            <a class="project" href="https://sites.arthurp.fr/omawatermark/" target="_blank" rel="noopener">
+              <div class="project-top"><h3>Omawatermark</h3><span class="project-tag">Web tool</span></div>
+              <p data-i18n="p.omawatermark">Ajoute un filigrane texte sur une image, localement dans le navigateur.</p>
+            </a>
+            <a class="project" href="https://sites.arthurp.fr/omacolor/" target="_blank" rel="noopener">
+              <div class="project-top"><h3>Omacolor</h3><span class="project-tag">Web tool</span></div>
+              <p data-i18n="p.omacolor">Convertisseur de couleurs (HEX/RGB/HSL) avec palette.</p>
+            </a>
+            <a class="project" href="https://sites.arthurp.fr/omaqr/" target="_blank" rel="noopener">
+              <div class="project-top"><h3>Omaqr</h3><span class="project-tag">Web tool</span></div>
+              <p data-i18n="p.omaqr">Générateur de QR codes simple et rapide.</p>
+            </a>
+            <a class="project" href="https://github.com/TristanPbty" target="_blank" rel="noopener">
+              <div class="project-top"><h3 data-i18n="p.more.title">Plus de projets</h3><span class="project-tag">GitHub</span></div>
+              <p data-i18n="p.more">Retrouve tous mes repos et expériences sur GitHub.</p>
+            </a>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title" data-i18n="contact.title">Contact</div>
+          <div class="contact-grid">
+            <a class="contact-card" href="https://github.com/TristanPbty" target="_blank" rel="noopener">
+              <div class="tool-icon" style="width:40px;height:40px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border);background:rgba(122,162,247,0.08);color:var(--accent);font-family:var(--mono)">GH</div>
+              <div><div class="contact-k">GitHub</div><div class="contact-v">github.com/TristanPbty</div></div>
+            </a>
+            <a class="contact-card" href="https://sites.arthurp.fr" target="_blank" rel="noopener">
+              <div class="tool-icon" style="width:40px;height:40px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border);background:rgba(122,162,247,0.08);color:var(--accent);font-family:var(--mono)">WS</div>
+              <div><div class="contact-k" data-i18n="contact.sites">Sites</div><div class="contact-v">sites.arthurp.fr</div></div>
+            </a>
+          </div>
+        </div>
+
+        <p class="disclaimer" style="margin-top:28px" data-i18n="disclaimer">© TristanPbty — fait avec le style Omarchy / Tokyo Night.</p>
+      </div></article></div>
+    </section>
+
+    <section class="overview" id="overview" hidden>
+      <button class="overview-card" data-goto="home"><div class="overview-window"><div class="overview-bar"><span class="overview-dot"></span><span class="overview-title">portfolio</span></div><div class="overview-body"><p class="overview-heading">Tristan<span class="accent">Pbty</span>.</p><p class="overview-text">Portfolio — projets web, Minecraft, Discord.</p></div></div></button>
+      <div class="sites-dock"><p class="sites-dock-label">sites</p><div class="sites-grid">
+        <a class="site-card" href="../omaclock/index.html"><div class="site-card-bar"><span class="overview-dot"></span><span class="overview-title">Omaclock</span></div><div class="site-card-body"><p class="site-card-name">Omaclock</p><p class="site-card-desc">Horloge</p></div></a>
+        <a class="site-card" href="../omamc/index.html"><div class="site-card-bar"><span class="overview-dot"></span><span class="overview-title">Omamc</span></div><div class="site-card-body"><p class="site-card-name">Omamc</p><p class="site-card-desc">Minecraft toolbox</p></div></a>
+        <a class="site-card current" href="../omaportfolio/index.html"><div class="site-card-bar"><span class="overview-dot"></span><span class="overview-title">Omaportfolio</span></div><div class="site-card-body"><p class="site-card-name">Omaportfolio</p><p class="site-card-desc">Portfolio</p></div></a>
+      </div></div>
+    </section>
+  </main>
+
+  <script src="assets/themes.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
