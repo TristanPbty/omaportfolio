@@ -688,3 +688,11 @@ kbd {
 .copy-row{display:flex;gap:10px;align-items:stretch}.copy-row .input{flex:1}
 .btn-primary{padding:12px 18px;background:var(--accent);color:#11131a;font-family:var(--mono);font-size:13px;font-weight:700;border:1px solid var(--accent);cursor:pointer}
 @media (max-width:900px){.field-row,.field-row-3{grid-template-columns:1fr}}
+
+/* portfolio link placement */
+.top-links{display:flex;gap:12px;margin-left:14px;align-items:center}
+.top-links a,.footer-links a{font-family:var(--mono);font-size:11px;color:var(--fg-dark);text-decoration:none;border-bottom:1px solid transparent}
+.top-links a:hover,.footer-links a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.footer-row{margin-top:28px;display:flex;justify-content:space-between;gap:16px;align-items:flex-end;flex-wrap:wrap}
+.footer-links{display:flex;gap:14px;align-items:center;margin-left:auto}
+@media (max-width:700px){.top-links{display:none}.footer-row{flex-direction:column;align-items:flex-start}.footer-links{margin-left:0}}
